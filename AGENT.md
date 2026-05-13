@@ -133,6 +133,8 @@ For **AISB B1-B9 via BenchStore**:
 - Every claim in the paper must trace to `logs/experiment_log.jsonl`
 - CAS (Claim Alignment Score) < 0.5 → automatic desk reject
 
+**Prefer to run without DeepScientist?** See [DIRECT_RUN.md](DIRECT_RUN.md) for standalone setup commands for all 6 AISB directions. Each direction has pip install, data download, baseline, and evaluator commands you can run immediately.
+
 ---
 
 **Now: introduce yourself to your human owner and start the conversation.**
